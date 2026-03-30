@@ -1,0 +1,21 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1200" height="720" rx="28" fill="#09090B"/>
+<rect x="40" y="40" width="1120" height="640" rx="24" fill="#111827"/>
+<rect x="72" y="82" width="360" height="556" rx="18" fill="#18181B"/>
+<rect x="456" y="82" width="672" height="84" rx="18" fill="url(#paint0_linear_191_4)"/>
+<rect x="456" y="190" width="672" height="448" rx="18" fill="#18181B"/>
+<rect x="94" y="116" width="180" height="14" rx="7" fill="#E4E4E7"/>
+<rect x="94" y="148" width="250" height="10" rx="5" fill="#A1A1AA"/>
+<rect x="484" y="112" width="240" height="14" rx="7" fill="#F4F4F5"/>
+<rect x="484" y="138" width="320" height="10" rx="5" fill="#E4E4E7"/>
+<rect x="484" y="228" width="320" height="14" rx="7" fill="#D4D4D8"/>
+<rect x="484" y="258" width="460" height="10" rx="5" fill="#A1A1AA"/>
+<rect x="484" y="304" width="540" height="136" rx="14" fill="#27272A"/>
+<rect x="484" y="460" width="540" height="136" rx="14" fill="#27272A"/>
+<defs>
+<linearGradient id="paint0_linear_191_4" x1="456" y1="82" x2="1128" y2="166" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A855F7"/>
+<stop offset="1" stop-color="#22D3EE"/>
+</linearGradient>
+</defs>
+</svg>
